@@ -88,4 +88,4 @@ I built shared styles for team branding and worked with design and marketing to 
 
 ## Portfolio and résumé
 
-The [one-page PDF](Jonathan-Hustead-Resume.pdf) matches the [portfolio source at publication](https://github.com/jmhustead81/jonathan-hustead-portfolio/tree/e49e67eaddf439d509c1a0721ea4c1799534bd2b). That repository includes the portfolio copy, original project screenshots, font configuration, and résumé generator.
+The [one-page PDF](Jonathan-Hustead-Resume.pdf) matches the [portfolio source at publication](https://github.com/jmhustead81/jonathan-hustead-portfolio/tree/331806ee65efc1d156a5732720cafbe3490f4e37). That repository includes the portfolio copy, original project screenshots, font configuration, and résumé generator.

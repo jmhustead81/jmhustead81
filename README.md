@@ -8,6 +8,10 @@ At **Fanatics**, I worked on hundreds of sports storefronts. Every team wanted i
 
 I still think about that when I’m working on financial software. Take a search form. The filters might be different in every product, but moving through the results with a keyboard should feel the same everywhere. I use Razor Class Libraries to share those controls across .NET applications so we can fix a keyboard issue in one place.
 
+## SignalDesk
+
+[SignalDesk](https://github.com/jmhustead81/SignalDesk) is a .NET 10 Razor Class Library with a working incident history dashboard. Try filtering the list, copying the URL and opening it with JavaScript disabled. The same incidents should appear. The [browser tests](https://github.com/jmhustead81/SignalDesk/blob/main/tests/board.spec.js) cover that fallback and check what happens to keyboard focus when htmx replaces the results.
+
 ## What I work with
 
 | Area | Technologies |
