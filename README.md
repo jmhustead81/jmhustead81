@@ -10,7 +10,9 @@ I still think about that when I’m working on financial software. Take a search
 
 ## SignalDesk
 
-[SignalDesk](https://github.com/jmhustead81/SignalDesk) is a .NET 10 Razor Class Library with a working incident history dashboard. Try filtering the list, copying the URL and opening it with JavaScript disabled. The same incidents should appear. The [browser tests](https://github.com/jmhustead81/SignalDesk/blob/main/tests/board.spec.js) cover that fallback and check what happens to keyboard focus when htmx replaces the results.
+SignalDesk is an incident dashboard built with a .NET 10 Razor Class Library. A teammate can open a filtered link and see the same incidents, even with JavaScript off. The [browser tests](https://github.com/jmhustead81/SignalDesk/blob/main/tests/board.spec.js) check that behavior and where keyboard focus lands after htmx updates the results.
+
+[Live demo](https://signaldesk.jonathanhustead.com/) · [Source code](https://github.com/jmhustead81/SignalDesk)
 
 ## What I work with
 
