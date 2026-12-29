@@ -1,0 +1,13 @@
+{
+  "name": "profile-artwork",
+  "private": true,
+  "scripts": {
+    "build": "node cover.cjs",
+    "render": "node cover.cjs --render-only"
+  },
+  "dependencies": {
+    "@fontsource-variable/source-serif-4": "6.0.2",
+    "@fontsource/ibm-plex-sans": "5.3.0",
+    "sharp": "0.35.6"
+  }
+}

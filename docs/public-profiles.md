@@ -13,6 +13,10 @@ Staff Software Engineer at SS&C Advent. I build shared UI components for financi
 
 ## [LinkedIn](https://www.linkedin.com/in/jmhustead/)
 
+### Cover image
+
+[Uploaded PNG](../assets/linkedin-cover.png) · [Editable SVG](../assets/linkedin-cover.svg) · [Source files and build instructions](../tools/branding/README.md)
+
 ### Headline
 
 Staff Software Engineer at SS&C Advent | Front-end architecture and design systems
